@@ -25,7 +25,7 @@ class Transaksi extends Database {
         $stmtUpdate->bind_param("ii", $stokBaru, $id_produk);
         $stmtUpdate->execute();
 
-        $qryInsert = "INSERT INTO transaksi (id_produk, jumlah VALUES (?, ?)";
+        $qryInsert = "INSERT INTO transaksi (id_produk, jumlah) VALUES (?, ?)";
         $stmtInsert = $this->conn->prepare($qryInsert);
         $stmtInsert->bind_param("ii", $id_produk, $jumlah);
         return $stmtInsert->execute();
