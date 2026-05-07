@@ -47,9 +47,7 @@ if(isset($_POST['submit'])){
         </select> <br><br>
         <label>Jumlah Transaksi</label> <br>
         <input type="number" name="jumlah" required> <br><br>
-        <button type="submit" name="submit">
-            Simpan Transaksi
-        </button>
+        <button type="submit" name="submit">Simpan Transaksi</button>
     </form>
     
     <a href="dashboard.php">Kembali ke Dashboard</a>
